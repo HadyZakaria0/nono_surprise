@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>مغامرة حبنا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+<div id="progress"></div>
+<button id="musicBtn" hidden aria-label="الموسيقى">🎵</button>
+<div id="toast"></div>
+
+<!-- البداية -->
+<section class="screen active" id="start">
+  <div class="emoji pulse">💘</div>
+  <div class="names"><span id="nHer"></span> <b>❤</b> <span id="nYou"></span></div>
+  <h1 id="gameTitle"></h1>
+  <p id="introText" class="lead"></p>
+  <button class="btn" id="startBtn">ابدأي المغامرة</button>
+</section>
+
+<!-- بطاقة الفصل -->
+<section class="screen" id="chapter">
+  <div class="card center">
+    <div class="kicker" id="chKicker"></div>
+    <div class="emoji" id="chEmoji"></div>
+    <h2 id="chTitle"></h2>
+    <p class="lead" id="chText"></p>
+    <button class="btn" id="chBtn">يلا</button>
+  </div>
+</section>
+
+<!-- العالم -->
+<section class="screen" id="world">
+  <canvas id="cv"></canvas>
+  <div class="hud"><div id="chName"></div><div id="memCount"></div></div>
+  <div class="tip" id="tip">اضغطي واسحبي عشان تمشي 👆</div>
+</section>
+
+<!-- نافذة الذكرى -->
+<div class="overlay" id="dlg" hidden>
+  <div class="card center">
+    <div class="emoji" id="dEmoji"></div>
+    <h2 id="dTitle"></h2>
+    <img id="dImg" alt="" hidden>
+    <p class="lead" id="dText"></p>
+    <button class="btn" id="dBtn">كمّلي 💕</button>
+  </div>
+</div>
+
+<!-- الرسالة الأخيرة -->
+<section class="screen" id="final">
+  <div class="card letter">
+    <div id="letter"></div>
+    <div id="ask" hidden>
+      <h2 id="askText"></h2>
+      <div class="row">
+        <button class="btn" id="yesBtn"></button>
+        <button class="btn ghost" id="noBtn"></button>
+      </div>
+    </div>
+    <button class="skip" id="skipBtn">تخطي الكتابة ›</button>
+  </div>
+</section>
+
+<!-- النهاية -->
+<section class="screen" id="end">
+  <div class="card center wide">
+    <div class="emoji pulse">💍</div>
+    <h2 id="endTitle"></h2>
+    <p class="lead" id="endText"></p>
+    <div id="days" class="days" hidden></div>
+    <div id="photos"></div>
+    <button class="btn ghost" id="againBtn">نعيد المغامرة</button>
+  </div>
+</section>
+
+<script src="config.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
